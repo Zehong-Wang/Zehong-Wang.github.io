@@ -5,7 +5,7 @@ selected:       false
 pub:            "ACM International Conference on Web Search and Data Mining (WSDM)"
 pub_date:       "2025"
 topics:
-  - self-supervised-learning
+  - graph-learning
 # tldr: >-
 #   We develop SimMLP, an efficient inference method for training MLPs on graphs without supervision.
 # # abstract: >-

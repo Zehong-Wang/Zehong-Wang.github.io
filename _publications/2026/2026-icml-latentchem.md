@@ -5,7 +5,7 @@ selected:       false
 pub:            "International Conference on Machine Learning (ICML)"
 pub_date:       "2026"
 topics:
-  - drug-discovery
+  - biomolecules
 cover:          /assets/images/covers/2026-arxiv-latentchem.png
 authors:
   - Xinwu Ye

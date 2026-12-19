@@ -5,7 +5,7 @@ selected:       false
 pub:            "Annual Meeting of the Association for Computational Linguistics (ACL)"
 pub_date:       "2025"
 topics:
-  - reasoning
+  - generative-models-agents
 # # tldr: >-
 #   We introduce NGQA, a benchmark for nutritional graph question answering with personalized health-aware reasoning.
 # # abstract: >-

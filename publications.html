@@ -7,7 +7,7 @@ body_attr: >-
   data-spy="scroll" data-target="#navbar-year" data-offset="100"
 ---
 
-{% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
+{% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by: "pub_date" %}
 {% assign preprints = site.publications | sort: "date" | reverse | where: "type", "preprint" %}
 {% assign has_preprints = preprints | size %}
 {% assign surveys = site.publications | sort: "date" | reverse | where: "type", "survey" %}
@@ -19,18 +19,12 @@ body_attr: >-
     <div class="col-12 col-lg-10">
         <div class="topic-filter-bar">
             <button type="button" class="topic-chip active" data-topic="all">All</button>
-            <button type="button" class="topic-chip" data-topic="surveys-and-tutorials">Surveys & Tutorials</button>
-            <button type="button" class="topic-chip" data-topic="graph-pattern-machine">Graph Pattern Machine</button>
-            <button type="button" class="topic-chip" data-topic="foundation-model">Foundation Model</button>
-            <button type="button" class="topic-chip" data-topic="ai-agent">AI Agent</button>
-            <button type="button" class="topic-chip" data-topic="reasoning">Reasoning</button>
-            <button type="button" class="topic-chip" data-topic="drug-discovery">Drug Discovery</button>
-            <button type="button" class="topic-chip" data-topic="public-health">Public Health</button>
-            <button type="button" class="topic-chip" data-topic="multi-modality">Multi-Modality</button>
-            <button type="button" class="topic-chip" data-topic="weight-space-learning">Weight-Space Learning</button>
-            <button type="button" class="topic-chip" data-topic="trustworthy-ai">Trustworthy AI</button>
-            <button type="button" class="topic-chip" data-topic="self-supervised-learning">Self-Supervised Learning</button>
+            <button type="button" class="topic-chip" data-topic="graph-learning">Graph Learning</button>
+            <button type="button" class="topic-chip" data-topic="biomolecules">Biomolecules</button>
+            <button type="button" class="topic-chip" data-topic="interpretability-trustworthiness">Interpretability &amp; Trustworthiness</button>
+            <button type="button" class="topic-chip" data-topic="generative-models-agents">Generative Models &amp; Agents</button>
         </div>
+        <p class="pub-legend mt-2 mb-0">* equal contribution &nbsp;&nbsp; <sup><i class="fas fa-envelope" style="font-size:0.8em;"></i></sup> corresponding author</p>
 
         {% if has_preprints > 0 %}
         <div class="pub-section-block" data-section-id="preprints">
@@ -38,7 +32,7 @@ body_attr: >-
         <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
             {% for item in preprints %}
                 <div class="pub-wrapper" data-topics="{{ item.topics | join: ' ' }}">
-                    {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
+                    {% include widgets/publication_item.html item=item compact=true hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
                 </div>
             {% endfor %}
         </div>
@@ -51,7 +45,7 @@ body_attr: >-
         <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
             {% for item in surveys %}
                 <div class="pub-wrapper" data-topics="{{ item.topics | join: ' ' }}">
-                    {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
+                    {% include widgets/publication_item.html item=item compact=true hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
                 </div>
             {% endfor %}
         </div>
@@ -72,7 +66,7 @@ body_attr: >-
         <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
             {% for item in year_items %}
                 <div class="pub-wrapper" data-topics="{{ item.topics | join: ' ' }}">
-                    {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
+                    {% include widgets/publication_item.html item=item compact=true hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
                 </div>
             {% endfor %}
         </div>

@@ -6,7 +6,7 @@ pub:            "Conference on Language Modeling (COLM)"
 pub_date:       "2026"
 cover:          /assets/images/covers/2026-colm-prescam.png
 topics:
-  - trustworthy-ai
+  - interpretability-trustworthiness
 authors:
   - Weixiang Sun
   - Shang Ma

@@ -5,7 +5,7 @@ selected:       false
 pub:            "International Conference on Machine Learning (ICML)"
 pub_date:       "2026"
 topics:
-  - multi-modality
+  - graph-learning
 # tldr: >-
 #   We propose G-Substrate, a framework that leverages graph structures as a unified substrate across different data modalities.
 # abstract: >-

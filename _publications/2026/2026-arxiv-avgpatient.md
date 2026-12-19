@@ -6,8 +6,7 @@ type:           preprint
 pub:            "arXiv preprint"
 pub_date:       "2026"
 topics:
-  - public-health
-  - trustworthy-ai
+  - interpretability-trustworthiness
 cover:          /assets/images/covers/2026-arxiv-avgpatient.png
 authors:
   - Weixiang Sun

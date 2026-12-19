@@ -1,12 +1,12 @@
 ---
 title:          "ProteoCraft: Protein Design as Proposal-Verification Search"
 date:           2026-11-02 00:01:00 +0800
-selected:       false
+selected:       true
 type:           preprint
 pub:            "arXiv preprint"
 pub_date:       "2026"
 topics:
-  - drug-discovery
+  - biomolecules
 cover:          /assets/images/covers/2026-arxiv-proteocraft.png
 authors:
   - Fang Wu

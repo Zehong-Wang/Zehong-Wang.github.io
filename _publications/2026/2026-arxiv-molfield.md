@@ -1,12 +1,12 @@
 ---
 title:          "Molecular Representations in Implicit Functional Space via Hyper-Networks"
 date:           2026-01-29 00:02:00 +0800
-selected:       true
+selected:       false
 type:           preprint
 pub:            "arXiv preprint"
 pub_date:       "2026"
 topics:
-  - drug-discovery
+  - biomolecules
 # tldr: >-
 #   We introduce LongDA, a comprehensive benchmark for evaluating LLM agents on long-document data analysis tasks.
 # abstract: >-

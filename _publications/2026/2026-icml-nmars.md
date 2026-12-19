@@ -6,7 +6,7 @@ pub:            "International Conference on Machine Learning (ICML)"
 pub_date:       "2026"
 cover:          /assets/images/covers/2026-icml-nmars.png
 topics:
-  - reasoning
+  - generative-models-agents
 authors:
   - Tianyi Ma
   - Yiyue Qian

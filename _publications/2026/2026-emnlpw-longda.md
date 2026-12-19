@@ -5,7 +5,7 @@ selected:       false
 pub:            "DocInsights @ EMNLP Workshop"
 pub_date:       "2026"
 topics:
-  - ai-agent
+  - generative-models-agents
 # tldr: >-
 #   We introduce LongDA, a comprehensive benchmark for evaluating LLM agents on long-document data analysis tasks.
 # abstract: >-

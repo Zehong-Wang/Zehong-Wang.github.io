@@ -5,7 +5,7 @@ selected:       false
 pub:            "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
 pub_date:       "2026"
 topics:
-  - trustworthy-ai
+  - graph-learning
 cover:          /assets/images/covers/2026-arxiv-stemgnn.png
 authors:
   - Xiaoguang Guo

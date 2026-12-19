@@ -1,11 +1,11 @@
 ---
 title:          "W2T: LoRA Weights Already Know What They Can Do"
 date:           2026-08-20 00:01:00 +0800
-selected:       true
+selected:       false
 pub:            "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
 pub_date:       "2026"
 topics:
-  - weight-space-learning
+  - interpretability-trustworthiness
 cover:          /assets/images/covers/2026-arxiv-w2t.png
 authors:
   - Xiaolong Han

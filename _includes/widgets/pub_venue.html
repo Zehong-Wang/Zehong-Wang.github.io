@@ -1,0 +1,21 @@
+{%- comment -%}
+Venue line for a publication. "Full Name (ABBR)" is shown as "ABBR year - Full Name";
+anything after "(ABBR)" (e.g. "(Oral)") follows the name. arXiv / Preprints.org become "arXiv year".
+{%- endcomment -%}
+{%- assign v = include.item -%}
+{%- assign pub_abbr = "" -%}
+{%- if v.pub contains " (" -%}
+    {%- assign pub_head = v.pub | split: " (" | first -%}
+    {%- assign pub_rest = v.pub | remove_first: pub_head | remove_first: " (" -%}
+    {%- assign pub_abbr = pub_rest | split: ")" | first -%}
+    {%- assign pub_tail = pub_rest | remove_first: pub_abbr | remove_first: ")" -%}
+    {%- if pub_abbr == "Oral" or pub_abbr == "Spotlight" -%}{%- assign pub_abbr = "" -%}{%- endif -%}
+{%- endif -%}
+{%- if pub_abbr != "" -%}
+{{ v.pub_pre }}<span class="pub-compact-venue">{{ pub_abbr }} {{ v.pub_date }}</span> - <i>{{ pub_head }}{{ pub_tail }}</i>{{ v.pub_post }}
+{%- elsif v.pub == "arXiv preprint" or v.pub == "Preprints.org" -%}
+{%- assign pub_short = v.pub | remove: " preprint" -%}
+{{ v.pub_pre }}<span class="pub-compact-venue">{{ pub_short }} {{ v.pub_date }}</span>{{ v.pub_post }}
+{%- else -%}
+{{ v.pub_pre }}<i>{{ v.pub }}</i>{{ v.pub_post }} {{ v.pub_date }}
+{%- endif -%}

@@ -4,6 +4,7 @@
         {% if include.title %}{{ include.title }}{% else %}<i class="fas fa-star"></i> Selected Recent Publications{% endif %} 
         <a href="{{ 'publications' | relative_url }}">(view all <i class="fas fa-angle-double-right"></i>)</a>
     </h6>
+    <p class="pub-legend px-3 pt-2 mb-0">* equal contribution &nbsp;&nbsp; <sup><i class="fas fa-envelope" style="font-size:0.8em;"></i></sup> corresponding author</p>
     {% for item in publications limit:include.limit %}
         {% include widgets/publication_item.html item=item first=false last=false %}    
     {% endfor %}

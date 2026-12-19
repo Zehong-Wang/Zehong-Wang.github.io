@@ -1,12 +1,12 @@
 ---
 title:          "Why Reasoning Fails to Plan: A Planning-Centric Analysis of Long-Horizon Decision Making in LLM Agents"
 date:           2026-01-29 00:01:00 +0800
-selected:       true
+selected:       false
 type:           preprint
 pub:            "arXiv preprint"
 pub_date:       "2026"
 topics:
-  - reasoning
+  - generative-models-agents
 # tldr: >-
 #   We introduce LongDA, a comprehensive benchmark for evaluating LLM agents on long-document data analysis tasks.
 # abstract: >-

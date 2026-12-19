@@ -47,6 +47,7 @@
 
 {%- endfor -%}
 
+{%- unless include.hide_legend -%}
 {%- if has_eq_contrib or has_corresponding %}
 <mark>(
     {%- if has_eq_contrib -%}
@@ -58,3 +59,4 @@
     {%- endif -%}
 )</mark>
 {%- endif -%}
+{%- endunless -%}

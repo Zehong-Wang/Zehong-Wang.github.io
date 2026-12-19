@@ -5,7 +5,7 @@ selected:       true
 pub:            "International Conference on Machine Learning (ICML)"
 pub_date:       "2025"
 topics:
-  - graph-pattern-machine
+  - graph-learning
 # tldr: >-
 #   We develop GPM, a novel Transformer-based graph representation learning framework that goes beyond message passing.
 # # abstract: >-

@@ -1,13 +1,12 @@
 ---
 title:          "A Survey of Weight Space Learning: Understanding, Representation, and Generation"
 date:           2026-03-10 00:01:00 +0800
-selected:       true
+selected:       false
 type:           survey
 pub:            "arXiv preprint"
 pub_date:       "2026"
 topics:
-  - weight-space-learning
-  - surveys-and-tutorials
+  - interpretability-trustworthiness
 pub_last:       ' <span class="badge badge-pill badge-publication badge-primary">Survey</span>'
 cover:          /assets/images/covers/2026-arxiv-wsl-survey.png
 authors:

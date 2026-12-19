@@ -6,8 +6,7 @@ type:           survey
 pub:            "arXiv preprint"
 pub_date:       "2025"
 topics:
-  - ai-agent
-  - surveys-and-tutorials
+  - generative-models-agents
 pub_last:       ' <span class="badge badge-pill badge-publication badge-primary">Survey</span>'
 # tldr: >-
 #   A comprehensive review of large language models for cross-disciplinary research and applications across academic fields.

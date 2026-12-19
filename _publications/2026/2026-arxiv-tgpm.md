@@ -5,7 +5,7 @@ selected:       false
 pub:            "GFM @ ICML Workshop (Oral)"
 pub_date:       "2026"
 topics:
-  - graph-pattern-machine
+  - graph-learning
 # tldr: >-
 #   We introduce LongDA, a comprehensive benchmark for evaluating LLM agents on long-document data analysis tasks.
 # abstract: >-

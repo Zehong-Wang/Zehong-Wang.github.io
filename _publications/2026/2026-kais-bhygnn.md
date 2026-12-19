@@ -5,7 +5,7 @@ selected:       false
 pub:            "Knowledge and Information Systems (KAIS)"
 pub_date:       "2026"
 topics:
-  - self-supervised-learning
+  - graph-learning
 cover:          /assets/images/covers/2026-arxiv-bhygnn.png
 authors:
   - Tianyi Ma

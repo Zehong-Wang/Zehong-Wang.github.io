@@ -5,7 +5,7 @@ selected:       false
 pub:            "Annual Conference on Neural Information Processing Systems (NeurIPS)"
 pub_date:       "2025"
 topics:
-  - ai-agent
+  - generative-models-agents
 # tldr: >-
 #   We develop AutoData, a hypergraph-based multi-agent system for automatic web data collection.
 # # abstract: >-

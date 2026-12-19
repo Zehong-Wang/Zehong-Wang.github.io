@@ -5,7 +5,7 @@ selected:       false
 pub:            "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
 pub_date:       "2026"
 topics:
-  - public-health
+  - graph-learning
 cover:          /assets/images/covers/2026-arxiv-opbench.png
 authors:
   - Tianyi Ma

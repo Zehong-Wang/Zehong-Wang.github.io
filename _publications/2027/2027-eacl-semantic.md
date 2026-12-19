@@ -5,7 +5,7 @@ selected:       false
 pub:            "Conference of the European Chapter of the Association for Computational Linguistics (EACL)"
 pub_date:       "2027"
 topics:
-  - multi-modality
+  - graph-learning
 # tldr: >-
 #   We propose a semantic refinement approach using LLMs to enhance graph representations with richer semantic information.
 # abstract: >-

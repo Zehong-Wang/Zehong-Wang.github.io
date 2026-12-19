@@ -6,7 +6,7 @@ pub:            "Conference on Empirical Methods in Natural Language Processing 
 pub_date:       "2026"
 cover:          /assets/images/covers/2026-emnlp-collabtax.png
 topics:
-  - ai-agent
+  - generative-models-agents
 authors:
   - Weixiang Sun
   - <b>Zehong Wang</b>#

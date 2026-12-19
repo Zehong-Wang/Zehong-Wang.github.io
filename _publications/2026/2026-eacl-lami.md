@@ -5,7 +5,7 @@ selected:       false
 pub:            "Conference of the European Chapter of the Association for Computational Linguistics (EACL)"
 pub_date:       "2026"
 topics:
-  - multi-modality
+  - interpretability-trustworthiness
 # tldr: >-
 #   We develop an interpretable graph-language model (LAMI) for detecting youth illicit drug use from social media.
 # # abstract: >-

@@ -1,13 +1,12 @@
 ---
 title:          "Graph Foundation Models: A Comprehensive Survey"
 date:           2025-05-05 00:01:00 +0800
-selected:       true
+selected:       false
 type:           survey
 pub:            "arXiv preprint"
 pub_date:       "2025"
 topics:
-  - foundation-model
-  - surveys-and-tutorials
+  - graph-learning
 pub_last:       ' <span class="badge badge-pill badge-publication badge-primary">Survey</span>'
 # tldr: >-
 #   A comprehensive survey on graph foundation models covering architectures, training methods, and applications.

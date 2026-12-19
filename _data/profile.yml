@@ -23,35 +23,28 @@ orcid: 0000-0002-7670-6777
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am a fourth year Ph.D. student (2023 Fall - Present) in Computer Science and Engineering at <a href="https://www.nd.edu/">University of Notre Dame</a> advised by <a href="http://yes-lab.org/">Prof. Yanfang (Fanny) Ye</a>.  
-    My research focuses on developing generalizable AI systems that integrate multimodal data for scientific discovery. 
-    Recently, I have been working on scientific foundation models and AI agents, with the goal of building AI scientists for drug discovery and public health.
+    I am a fourth-year Ph.D. student in Computer Science and Engineering at the <a href="https://www.nd.edu/">University of Notre Dame</a>, advised by <a href="http://yes-lab.org/">Prof. Yanfang (Fanny) Ye</a>.
+    My long-term goal is to understand self-organization: how simple local rules give rise to complex global behavior.
+    I believe the world is multi-scale and interconnected, and that systems which seem unrelated often share the same underlying principles.
   </p>
-  <ul>
-
-    <li>
-      <strong>Graph Learning:</strong>
-      graph foundation model, graph pattern machine, graph generation, heterogeneous graph, temporal graph, hypergraph, etc. (<a href="https://arxiv.org/abs/2505.15116">Survey</a>, <a href="https://arxiv.org/abs/2411.06070">GFT</a>, <a href="https://arxiv.org/abs/2501.18739">GPM</a>, <a href="https://openreview.net/forum?id=tdMWo3jB21">G2PM</a>, <a href="https://arxiv.org/abs/2601.22454">TGPM</a>, <a href="https://arxiv.org/abs/2605.16527">HGPM</a>).
-    </li>
-
-    <li>
-      <strong>Agentic AI:</strong>
-      self-evolving, memory, long-horizon planning, world model, multi-agent system, etc. (<a href="https://arxiv.org/abs/2606.12780">ProPlay</a>, <a href="https://arxiv.org/abs/2601.22311">FLARE</a>, <a href="https://arxiv.org/abs/2607.02846">OCM</a>, <a href="https://arxiv.org/abs/2505.15859">AutoData</a>, <a href="https://arxiv.org/abs/2608.22152">Collaboration Tax</a>).
-    </li>
-        
-    <li>
-      <strong>AI for Science:</strong> 
-      ai scientist, molecular dynamics, scientific reasoning, de novo design, virtual cell, etc. (<a href="https://arxiv.org/abs/2611.03963">ProteoCraft</a>, <a href="https://arxiv.org/abs/2606.12916">MDForge</a>, <a href="https://arxiv.org/abs/2510.10402">TreeDiff</a>, <a href="https://arxiv.org/abs/2601.22327">MolField</a>, <a href="https://arxiv.org/abs/2611.11679">Average Patient</a>, <a href="https://arxiv.org/abs/2605.02937">Proteo-R1</a>).
-    </li>
-  </ul>
 
   <p>
-    Feel free to reach out me via email, wechat, or linkedin if you have any questions, explore potential collaborations, or coffee chat! 😊
+    Currently, I study the cell, one of the most complex self-organizing systems in nature, using agentic AI, graph learning, and generative models.
+    I carry these insights into other domains, and vice versa: <a href="https://openreview.net/forum?id=lrbrp69tCo">how neural networks learn</a>, <a href="https://openreview.net/forum?id=zgLYHmikPb">how language self-organizes</a>, <a href="https://arxiv.org/abs/2608.22152">how agents coordinate</a>, and <a href="https://arxiv.org/abs/2501.18739">how networks form patterns</a>.
+    On the application side, I am interested in discovering new drugs (<a href="https://arxiv.org/abs/2606.12916">MDForge</a>, <a href="https://openreview.net/forum?id=K8tFj2EkcK">ReacFlow</a>, <a href="https://arxiv.org/abs/2510.10402">TreeDiff</a>, <a href="https://arxiv.org/abs/2611.03963">ProteoCraft</a>).
+  </p>
+
+  <p>
+    Previously, I worked on graph foundation models (<a href="https://arxiv.org/abs/2411.06070">GFT</a>, <a href="https://arxiv.org/abs/2501.18739">GPM</a>, <a href="https://openreview.net/forum?id=tdMWo3jB21">G2PM</a>) and AI agents (<a href="https://arxiv.org/abs/2606.12780">ProPlay</a>, <a href="https://arxiv.org/abs/2601.22311">FLARE</a>).
+  </p>
+
+  <p>
+    Feel free to reach out to me via email, WeChat, or LinkedIn if you have any questions, want to explore potential collaborations, or just want to have a coffee chat.
   </p>
 
 portrait_url: /assets/images/photos/Photo-Zehong-1.png
-portrait_caption: >-
-  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
+# portrait_caption: >-
+#   Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
 
 education:
 - name: University of Notre Dame

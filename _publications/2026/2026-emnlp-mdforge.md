@@ -6,8 +6,7 @@ pub:            "Conference on Empirical Methods in Natural Language Processing 
 pub_date:       "2026"
 cover:          /assets/images/covers/2026-arxiv-mdforge.png
 topics:
-  - ai-agent
-  - drug-discovery
+  - biomolecules
 authors:
   - <b>Zehong Wang</b>
   - Yijun Ma

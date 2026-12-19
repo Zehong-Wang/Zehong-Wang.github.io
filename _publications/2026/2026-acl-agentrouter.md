@@ -5,7 +5,7 @@ selected:       false
 pub:            "Annual Meeting of the Association for Computational Linguistics (ACL)"
 pub_date:       "2026"
 topics:
-  - ai-agent
+  - generative-models-agents
 # tldr: >-
 #   We propose AgentRouter, a knowledge-graph-guided routing mechanism for collaborative multi-agent question answering.
 # # abstract: >-

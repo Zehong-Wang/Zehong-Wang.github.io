@@ -1,11 +1,11 @@
 ---
 title:          "Diet-ODIN: A Novel Framework for Opioid Misuse Detection with Interpretable Dietary Patterns"
 date:           2024-05-15 00:01:00 +0800
-selected:       true
+selected:       false
 pub:            "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
 pub_date:       "2024"
 topics:
-  - public-health
+  - interpretability-trustworthiness
 # tldr: >-
 #   We develop Diet-ODIN, a framework for opioid misuse detection using interpretable dietary patterns.
 # abstract: >-

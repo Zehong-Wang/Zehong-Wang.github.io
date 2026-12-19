@@ -5,7 +5,7 @@ selected:       false
 pub:            "Annual Conference on Neural Information Processing Systems (NeurIPS), Position Paper Track"
 pub_date:       "2026"
 topics:
-  - weight-space-learning
+  - interpretability-trustworthiness
 authors:
   - Tobias Ettling
   - Damian Falk

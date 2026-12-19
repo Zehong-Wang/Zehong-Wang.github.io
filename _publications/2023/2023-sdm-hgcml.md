@@ -5,7 +5,7 @@ selected:       false
 pub:            "SIAM International Conference on Data Mining (SDM)"
 pub_date:       "2023"
 topics:
-  - self-supervised-learning
+  - graph-learning
 # tldr: >-
 #   We propose a heterogeneous graph contrastive multi-view learning framework for complex graph analysis.
 # abstract: >-

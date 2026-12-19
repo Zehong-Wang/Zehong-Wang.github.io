@@ -114,6 +114,59 @@ div.lazy {
     font-size: 0.9rem;
 }
 
+/* Section headings on the Publications page (Preprints, Surveys, years) */
+.pub-section-block h2 {
+    font-size: 1.5rem;
+}
+
+/* Compact publication row (every paper on the Publications page) */
+.pub-compact {
+    padding: 0.7rem 1.25rem !important;
+}
+
+.pub-compact-title {
+    font-size: 1.06rem;
+    line-height: 1.4;
+    color: #1f2328;
+    margin-bottom: 0.2rem;
+}
+
+.pub-compact-title a {
+    color: inherit;
+}
+
+.pub-compact-title a:hover {
+    color: #0969da;
+    text-decoration: none;
+}
+
+.pub-compact-authors,
+.pub-compact-meta {
+    font-size: 0.86rem;
+    line-height: 1.45;
+    color: #6c757d;
+}
+
+/* author_list.html marks every name .text-body (dark, !important); mute it here */
+.pub-compact-authors .text-body {
+    color: #6c757d !important;
+}
+
+.pub-compact-authors b,
+.pub-compact-authors strong {
+    color: #343a40;
+}
+
+.pub-compact-venue {
+    color: #343a40;
+    font-weight: 700;
+}
+
+.pub-legend {
+    font-size: 0.82rem;
+    color: #6c757d;
+}
+
 /* Publication toggle styles */
 .pub-content-wrapper {
     margin-top: 0.4rem;
@@ -121,7 +174,7 @@ div.lazy {
 
 .pub-content-box {
     background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-    border-left: 3px solid #007bff;
+    border-left: 3px solid #0969da;
     padding: 0.5rem 0.75rem;
     border-radius: 0.4rem;
     margin-bottom: 0.3rem;
@@ -129,7 +182,7 @@ div.lazy {
 }
 
 .pub-content-box:hover {
-    box-shadow: 0 2px 8px rgba(0, 123, 255, 0.15);
+    box-shadow: 0 2px 8px rgba(9, 105, 218, 0.15);
     transform: translateY(-1px);
 }
 
@@ -139,7 +192,7 @@ div.lazy {
 
 .pub-label {
     font-weight: 600;
-    color: #007bff;
+    color: #0969da;
     font-size: 0.75em;
     text-transform: uppercase;
     letter-spacing: 0.3px;
@@ -152,7 +205,7 @@ div.lazy {
 }
 
 .pub-toggle-btn {
-    color: #007bff;
+    color: #0969da;
     text-decoration: none;
     font-weight: 500;
     font-size: 0.8em;
@@ -169,10 +222,10 @@ div.lazy {
 
 .pub-toggle-btn:hover {
     color: #fff;
-    background-color: #007bff;
+    background-color: #0969da;
     text-decoration: none;
-    border-color: #007bff;
-    box-shadow: 0 2px 6px rgba(0, 123, 255, 0.3);
+    border-color: #0969da;
+    box-shadow: 0 2px 6px rgba(9, 105, 218, 0.3);
     transform: translateY(-1px);
 }
 
@@ -215,11 +268,85 @@ div.lazy {
 
 .topic-chip.active {
     color: #fff;
-    background-color: #007bff;
-    border-color: #007bff;
-    box-shadow: 0 2px 6px rgba(0, 123, 255, 0.3);
+    background-color: #0969da;
+    border-color: #0969da;
 }
 
 .pub-wrapper.filtered-out {
     display: none;
+}
+
+/* Quiet style (12/19): one muted accent colour, flat cards with thin borders */
+a {
+    color: #0969da;
+}
+
+a:hover {
+    color: #0550ae;
+}
+
+.badge-primary,
+.btn-primary {
+    background-color: #0969da;
+    border-color: #0969da;
+}
+
+.bg-white.shadow-sm {
+    box-shadow: none !important;
+    border: 1px solid #e9ecef !important;
+}
+
+/* Links inside running text: clear blue plus a light underline, so they are easy to spot */
+p a:not(.pub-toggle-btn) {
+    text-decoration: underline;
+    text-decoration-color: rgba(9, 105, 218, 0.35);
+    text-underline-offset: 2px;
+}
+
+p a:not(.pub-toggle-btn):hover {
+    text-decoration-color: currentColor;
+}
+
+p.pub-links a {
+    text-decoration: none;
+}
+
+/* Cover images in full publication cards: every figure sits in the same small 2:1 tile,
+   scaled to fit (never cropped), so cards line up whatever the figure's shape */
+.pub-cover {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: contain;
+    background-color: #f6f8fa;
+    padding: 0.25rem;
+}
+
+/* Card titles link to the paper; keep them looking like titles */
+.pub-card-title a {
+    color: inherit;
+}
+
+.pub-card-title a:hover {
+    color: #0969da;
+    text-decoration: none;
+}
+
+/* Full publication card (homepage): fixed-width figure column, text starts right after it,
+   left edge lines up with the card header */
+.pub-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+    padding: 1rem;
+}
+
+.pub-card-media {
+    flex: 0 0 10rem;
+    padding-top: 0.15rem;
+}
+
+.pub-card-body {
+    flex: 1 1 auto;
+    min-width: 0;
 }
